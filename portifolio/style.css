@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:rgb(247, 223, 191);
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 20px;
+}
+
+h1{
+    color: rgb(97, 9, 9);
+    text-align: center;
+
+}
+
+h2{
+    color: rgb(97, 9, 9);
+    border-bottom: 2px solid rgb(97, 9, 9);
+    padding-bottom: 5px;
+
+}
+
+p{
+    line-height: 1,5;
+}
+
+a{
+    color: rgb(141, 75, 75);
+    text-decoration:none;
+}
+
